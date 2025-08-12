@@ -1,0 +1,1 @@
+/home/bacon/.config/omarchy/current/theme/neovim.lua
